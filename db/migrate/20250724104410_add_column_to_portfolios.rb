@@ -1,4 +1,4 @@
-class AddColumnToPortfolios < ActiveRecord::Migration[8.0]
+class AddColumnToPortfolios < ActiveRecord::Migration[7.1]
   def change
     add_column :portfolios, :body, :text
     add_column :portfolios, :main_image, :text

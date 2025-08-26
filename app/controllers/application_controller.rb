@@ -12,7 +12,7 @@ class ApplicationController < ActionController::Base
   before_action  :set_copyright
 
   def set_copyright
-       @copyright = PortfolioViewTool::Renderer.copyright 'Meeran Siddiqui' , 'All rights reserved' 
+       @copyright = PortfolioViewTool::Renderer.copyright 'SAQUIB' , 'All rights reserved' 
   end
 end
 

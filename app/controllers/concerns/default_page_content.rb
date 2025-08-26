@@ -6,8 +6,8 @@ module DefaultPageContent
   end
 
   def set_page_defaults
-      @page_title = "Meeran Siddiqui | Ruby on Rails Developer Portfolio"  
-      @seo_keywords = "Meeran Siddiqui portfolio"
+      @page_title = "SAQUIB | Ruby on Rails Developer Portfolio"  
+      @seo_keywords = "SAQUIB portfolio"
   end
 
 end
